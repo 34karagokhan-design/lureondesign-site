@@ -1,9 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://lureondesign.co/</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://lureondesign.co/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://lureondesign.co/koleksiyonlar</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lureondesign.co/ataturk</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lureondesign.co/81-sehir</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lureondesign.co/van-gogh</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lureondesign.co/museum-collection</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lureondesign.co/botanical-archive</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lureondesign.co/japanese-heritage</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lureondesign.co/italian-summer</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lureondesign.co/vintage-ski-club</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lureondesign.co/old-money</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lureondesign.co/sinematik</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lureondesign.co/midnight-jazz</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lureondesign.co/little-explorers</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lureondesign.co/cocuk-odasi</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lureondesign.co/istanbul</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://lureondesign.co/seckiler</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>
