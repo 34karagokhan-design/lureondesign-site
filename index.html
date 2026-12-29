@@ -3,14 +3,55 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lureon Design .Co | Tablo &amp; Duvar Sanatı</title>
-<meta name="description" content="Lureon Design .Co — yaşam alanlarına karakter katan tablolar. Web sitemiz çok yakında burada; şimdilik tüm koleksiyonlarımız Shopier mağazamızda.">
+<title>Lureon Design .Co | Çerçeveli Tablo, Poster ve Duvar Sanatı</title>
+<meta name="description" content="Lureon Design .Co: çerçeveli tablo, poster ve duvar sanatı. 81 Şehir, Van Gogh, Botanical, Vintage Ski, Japanese Heritage ve daha fazlası; doğal ahşap, beyaz, siyah çerçeve, 4 ebat. Sipariş Shopier mağazamızda.">
 <meta property="og:title" content="Lureon Design .Co — Çok yakında buradayız">
 <meta property="og:description" content="Yaşam alanlarına karakter katan tablolar. Koleksiyonlarımız şimdilik Shopier mağazamızda.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://lureondesign.co">
 <meta property="og:image" content="https://cdn.jsdelivr.net/gh/34karagokhan-design/lureon-gorseller@main/LDC-32-006_K_AH.jpg">
 <meta name="theme-color" content="#f6eadf">
+<link rel="canonical" href="https://lureondesign.co/">
+<meta name="robots" content="index, follow">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="Lureon Design .Co">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://lureondesign.co/#org",
+      "name": "Lureon Design .Co",
+      "alternateName": ["Lureon Design", "Lureon Design Co"],
+      "url": "https://lureondesign.co/",
+      "logo": "https://cdn.jsdelivr.net/gh/34karagokhan-design/lureon-gorseller@main/LDC-32-006_K_AH.jpg",
+      "slogan": "Art · Design · Living",
+      "email": "designlureon@gmail.com",
+      "sameAs": ["https://www.instagram.com/lureondesignco/", "https://www.shopier.com/lureondesignco"]
+    },
+    {
+      "@type": "OnlineStore",
+      "@id": "https://lureondesign.co/#store",
+      "name": "Lureon Design .Co",
+      "url": "https://www.shopier.com/lureondesignco",
+      "description": "Çerçeveli tablo, poster ve duvar sanatı. Doğal ahşap, beyaz ve siyah çerçeve seçenekleriyle 15×21 cm'den 50×70 cm'ye dört ebat.",
+      "parentOrganization": {"@id": "https://lureondesign.co/#org"},
+      "areaServed": "TR",
+      "currenciesAccepted": "TRY"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://lureondesign.co/#site",
+      "url": "https://lureondesign.co/",
+      "name": "Lureon Design .Co",
+      "inLanguage": "tr-TR",
+      "publisher": {"@id": "https://lureondesign.co/#org"}
+    }
+  ]
+}
+</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%23fbebdd'/%3E%3Ccircle cx='32' cy='32' r='28' fill='none' stroke='%239c3418' stroke-width='2'/%3E%3Ctext x='32' y='41' font-family='Georgia,serif' font-size='26' text-anchor='middle' fill='%239c3418'%3EL%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -87,6 +128,18 @@
   .fallback{position:absolute; inset:0; overflow:auto; padding:90px 20px 40px; display:none; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:18px; background:var(--sand)}
   .fallback a{display:block; background:#fff; padding:10px; box-shadow:0 8px 18px rgba(0,0,0,.15)}
   .fallback img{width:100%; display:block}
+  /* ——— Hakkımızda / koleksiyon metni (arama motorları için de okunur) ——— */
+  .about{max-width:1240px; margin:0 auto; padding:72px clamp(20px,5vw,64px) 64px; display:grid; grid-template-columns:.9fr 1.1fr; gap:clamp(28px,5vw,80px)}
+  .about h2{font-family:var(--serif); font-weight:400; color:var(--espresso); font-size:clamp(32px,3.6vw,48px); line-height:1.1}
+  .about h2 em{color:var(--brick)}
+  .about .intro p{color:var(--muted); line-height:1.75; margin-top:18px; font-size:16px}
+  .about .facts{display:flex; flex-wrap:wrap; gap:10px; margin-top:22px}
+  .about .facts span{border:1px solid var(--sand); background:var(--peach); padding:8px 14px; border-radius:999px; font-size:13px; color:var(--text)}
+  .cols{display:grid; grid-template-columns:1fr 1fr; gap:22px 32px; list-style:none}
+  .cols h3{font-family:var(--serif); font-style:italic; font-weight:400; font-size:21px; color:var(--espresso)}
+  .cols p{font-size:14px; line-height:1.6; color:var(--muted); margin-top:4px}
+  @media (max-width:880px){ .about{grid-template-columns:1fr; padding-top:52px} .cols{grid-template-columns:1fr} }
+
   /* ——— Koleksiyon bandı ve alt bilgi ——— */
   .band{background:var(--terracotta); color:#fbe9dc; padding:26px clamp(20px,5vw,64px)}
   .band p{font-size:11px; letter-spacing:.32em; text-align:center; opacity:.8; margin-bottom:12px}
@@ -157,6 +210,27 @@
       <div class="loader" id="loader"><div class="ring"></div><p>SALON HAZIRLANIYOR</p></div>
     </div>
   </section>
+  <section class="about" id="hakkimizda" aria-labelledby="about-title">
+    <div class="intro">
+      <h2 id="about-title">Duvarlarınız için <em>seçilmiş tablolar</em></h2>
+      <p>Lureon Design .Co, yaşam alanlarına karakter katan çerçeveli tablolar, posterler ve duvar sanatı eserleri hazırlayan bir tasarım markasıdır. Salon, yatak odası, çocuk odası ve ofisler için seçtiğimiz her tasarımı özenle baskıya hazırlıyor, çerçeveleyip kapınıza gönderiyoruz.</p>
+      <p>Tüm tablolarımızı doğal ahşap, beyaz ve siyah çerçeve seçenekleriyle; 15×21, 21×30, 30×42 ve 50×70 cm olmak üzere dört farklı ebatta sipariş edebilirsiniz. Siparişleriniz güvenli ödeme altyapısıyla Shopier mağazamız üzerinden alınır.</p>
+      <div class="facts"><span>Çerçeveli tablo</span><span>Poster</span><span>Duvar dekorasyonu</span><span>3 çerçeve rengi</span><span>4 ebat</span><span>Türkiye geneli kargo</span></div>
+    </div>
+    <ul class="cols">
+      <li><h3>81 Şehir 81 Hikâye</h3><p>Türkiye'nin 81 ilini anlatan şehir tabloları ve şehir posterleri.</p></li>
+      <li><h3>Van Gogh Koleksiyonu</h3><p>Vincent van Gogh'un ünlü eserlerinden ilham alan sanat tabloları.</p></li>
+      <li><h3>Museum Collection</h3><p>Monet, Renoir ve Degas gibi ustaların klasik eserlerinden müze posterleri.</p></li>
+      <li><h3>Botanical Archive</h3><p>Kamelya, süsen ve çarkıfelek gibi botanik gravür tabloları.</p></li>
+      <li><h3>Japanese Heritage</h3><p>Ukiyo-e esintili Japon sanatı tabloları.</p></li>
+      <li><h3>Italian Summer</h3><p>Akdeniz ve İtalyan yazını yansıtan illüstrasyon tablolar.</p></li>
+      <li><h3>Vintage Ski Club</h3><p>Retro kayak ve dağ temalı vintage posterler.</p></li>
+      <li><h3>Midnight Jazz &amp; Old Money</h3><p>Siyah-beyaz caz sahneleri ve analog fotoğraf estetiğinde tablolar.</p></li>
+      <li><h3>Little Explorers</h3><p>Çocuk odası için masalsı illüstrasyon tablolar.</p></li>
+      <li><h3>Atatürk Koleksiyonu</h3><p>Ulu Önder Atatürk'ün portreleriyle hazırlanan tablolar.</p></li>
+    </ul>
+  </section>
+
   <section class="band">
     <p>KOLEKSİYONLARIMIZ</p>
     <ul>
